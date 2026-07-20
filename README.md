@@ -25,10 +25,9 @@ I build machine learning systems that sit at the intersection of deep learning a
 ## 📂 Featured Project
 
 | Project | Description |
-|---|---|
-| 🛩️ **NASA-GAN-TurboFan** | GAN-based synthetic data generation for turbofan engine RUL prediction using NASA's CMAPSS dataset |
-
----
+|---------|-------------|
+| 🛩️ **[NASA-GAN-TurboFan](https://github.com/anurita-bose/NASA-GAN-TurboFan)** | Designed a GAN-based data augmentation pipeline to generate synthetic sensor readings for turbofan engine degradation, addressing data scarcity in Remaining Useful Life (RUL) prediction. Trained and validated on NASA's C-MAPSS dataset using time-series preprocessing and deep learning models. |
+| 🎨 **[air-canvas](https://github.com/anurita-bose/air-canvas)** | Built a real-time, gesture-controlled drawing application using OpenCV and MediaPipe's hand-landmark detection (21-point tracking). Implements fingertip coordinate tracking and gesture classification to enable touchless drawing, color selection, and erasing without physical input devices. |
 
 ## 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=anurita-bose&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
