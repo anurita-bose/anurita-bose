@@ -1,6 +1,6 @@
 # Hi, I'm Anurita Bose 
 
-**ML Engineer · FlyRank Intern · VJTI Intern**
+**🧠 AI | DS | ML —  Intern · VJTI Researcher**
 
 I build AI machine learning systems that sit at the intersection of deep learning and real-world engineering problems — from predictive maintenance on jet engines to applied AI research.
 
