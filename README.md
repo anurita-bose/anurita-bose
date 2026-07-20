@@ -1,9 +1,12 @@
-# Hi, I'm Anurita Bose 👋
+# Hi, I'm Anurita Bose 
 
 **ML Engineer · FlyRank Intern · VJTI Intern**
 
-I build machine learning systems that sit at the intersection of deep learning and real-world engineering problems — from predictive maintenance on jet engines to applied AI research.
+I build AI machine learning systems that sit at the intersection of deep learning and real-world engineering problems — from predictive maintenance on jet engines to applied AI research.
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anurita-bose&show_icons=true&theme=radical)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=anurita-bose&theme=radical)
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anuritabose289/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anuritabose02@gmail.com)
 
@@ -11,9 +14,14 @@ I build machine learning systems that sit at the intersection of deep learning a
 
 ## 💫 About Me
 
-- 🔬 **FlyRank Intern** — Working on the **NASA-GAN-TurboFan Project**: training GANs on NASA's CMAPSS turbofan engine degradation dataset to synthesize realistic sensor sequences and improve predictive maintenance models. Goal: better fault detection and remaining useful life (RUL) estimation for aircraft engines — where reliability isn't optional.
-- 🏛️ **VJTI Intern** — Applied ML research at Veermata Jijabai Technological Institute, contributing to projects at the boundary of academic rigor and engineering practice.
-- 🤖 Passionate about making models work on hard, real-world data — from time-series sensor streams to generative deep learning.
+- 🔬 **Machine Learning Intern @ FlyRank AI** — Training GANs on NASA's CMAPSS dataset to synthesize realistic turbofan sensor data, improving fault detection & Remaining Useful Life (RUL) estimation for aircraft engines.
+- 🤖 **Robotics & Automation @ CodeAlpha** — Building automation systems bridging ML models with real-world robotics applications.
+- 📊 **Data Research Analyst @ Bluestock™** — Applied data analysis and research to support engineering-driven decision making.
+- 🏛️ **Software Development Intern @ Bluestock™** — Contributed to software development in a hybrid engineering environment.
+- 📈 **Data Analytics @ CodSoft** — Extracting insights from real-world datasets through applied data analytics.
+- 🧠 **AI-DS Intern @ Prodigy InfoTech** — Worked as a Data Analyst, applying AI/DS techniques to structured datasets.
+- 🐍 **Python Developer @ V2V EdTech** — Built AI-driven Python applications as part of a full-time development internship.
+- ❤️ **Social Impact Intern @ Queerlab NGO** — Contributed to socio-cultural impact initiatives, blending tech skills with community work.
 
 ---
 
